@@ -1,13 +1,8 @@
 import { renderMuseumOgImage } from "@/lib/og";
-import { getArtifactBySlug, getArtifacts } from "@/lib/repository";
+import { getArtifactBySlug } from "@/lib/repository";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-
-export async function generateStaticParams() {
-  const artifacts = await getArtifacts();
-  return artifacts.map((a) => ({ slug: a.slug }));
-}
 
 export default async function Image({
   params,

@@ -11,8 +11,12 @@ import {
 } from "@/lib/repository";
 import type { Metadata } from "next";
 
+export const dynamicParams = true;
+
 export function generateStaticParams() {
-  return getAllInLineagePairs().map((pair) => ({ pair }));
+  return getAllInLineagePairs()
+    .slice(0, 6)
+    .map((pair) => ({ pair }));
 }
 
 export async function generateMetadata({

@@ -1,13 +1,9 @@
 import { parseComparePairSlug } from "@/lib/diff";
 import { renderMuseumOgImage } from "@/lib/og";
-import { getAllInLineagePairs, getArtifactBySlug } from "@/lib/repository";
+import { getArtifactBySlug } from "@/lib/repository";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-
-export function generateStaticParams() {
-  return getAllInLineagePairs().map((pair) => ({ pair }));
-}
 
 export default async function Image({
   params,

@@ -166,6 +166,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   // --- AUDI 80 -> A4 (6 artifacts) ---
   {
     slug: "1972-audi-80-b1",
+    imageUrl: "/images/exhibition/1972-audi-80-b1.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/1972-audi-80-b1.jpg",
+    },
     name: "Audi 80 (B1)",
     year: 1972,
     eraLabel: "1970s",
@@ -187,6 +192,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   },
   {
     slug: "1978-audi-80-b2",
+    imageUrl: "/images/exhibition/1978-audi-80-b2.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/1978-audi-80-b2.jpg",
+    },
     name: "Audi 80 (B2)",
     year: 1978,
     eraLabel: "1970s",
@@ -207,6 +217,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   },
   {
     slug: "1986-audi-80-b3",
+    imageUrl: "/images/exhibition/1986-audi-80-b3.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/1986-audi-80-b3.jpg",
+    },
     name: "Audi 80 (B3)",
     year: 1986,
     eraLabel: "1980s",
@@ -227,6 +242,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   },
   {
     slug: "1991-audi-80-b4",
+    imageUrl: "/images/exhibition/1991-audi-80-b4.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/1991-audi-80-b4.jpg",
+    },
     name: "Audi 80 (B4)",
     year: 1991,
     eraLabel: "1990s",
@@ -247,6 +267,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   },
   {
     slug: "1994-audi-a4-b5",
+    imageUrl: "/images/exhibition/1994-audi-a4-b5.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/1994-audi-a4-b5.jpg",
+    },
     name: "Audi A4 (B5)",
     year: 1994,
     eraLabel: "1990s",
@@ -267,6 +292,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   },
   {
     slug: "2001-audi-a4-b6",
+    imageUrl: "/images/exhibition/2000-audi-a4-b6.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/2000-audi-a4-b6.jpg",
+    },
     name: "Audi A4 (B6)",
     year: 2001,
     eraLabel: "2000s",
@@ -289,6 +319,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   // --- APPLE IPHONE (6 artifacts) ---
   {
     slug: "2007-iphone-2g",
+    imageUrl: "/images/exhibition/2007-iphone-2g.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/2007-iphone-2g.jpg",
+    },
     name: "iPhone (2G)",
     year: 2007,
     eraLabel: "2000s",
@@ -309,6 +344,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   },
   {
     slug: "2008-iphone-3g",
+    imageUrl: "/images/exhibition/2008-iphone-3g.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/2008-iphone-3g.jpg",
+    },
     name: "iPhone 3G",
     year: 2008,
     eraLabel: "2000s",
@@ -329,6 +369,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   },
   {
     slug: "2010-iphone-4",
+    imageUrl: "/images/exhibition/2010-iphone-4.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/2010-iphone-4.jpg",
+    },
     name: "iPhone 4",
     year: 2010,
     eraLabel: "2010s",
@@ -349,6 +394,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   },
   {
     slug: "2014-iphone-6",
+    imageUrl: "/images/exhibition/2014-iphone-6.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/2014-iphone-6.jpg",
+    },
     name: "iPhone 6",
     year: 2014,
     eraLabel: "2010s",
@@ -369,6 +419,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   },
   {
     slug: "2017-iphone-x",
+    imageUrl: "/images/exhibition/2017-iphone-x.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/2017-iphone-x.jpg",
+    },
     name: "iPhone X",
     year: 2017,
     eraLabel: "2010s",
@@ -389,6 +444,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   },
   {
     slug: "2023-iphone-15",
+    imageUrl: "/images/exhibition/2023-iphone-15.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/2023-iphone-15.jpg",
+    },
     name: "iPhone 15",
     year: 2023,
     eraLabel: "2020s",
@@ -411,6 +471,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   // --- SONY PLAYSTATION (6 artifacts) ---
   {
     slug: "1994-playstation-1",
+    imageUrl: "/images/exhibition/1994-playstation.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/1994-playstation.jpg",
+    },
     name: "PlayStation (PS1)",
     year: 1994,
     eraLabel: "1990s",
@@ -431,6 +496,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   },
   {
     slug: "2000-playstation-2",
+    imageUrl: "/images/exhibition/2000-playstation-2.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/2000-playstation-2.jpg",
+    },
     name: "PlayStation 2 (PS2)",
     year: 2000,
     eraLabel: "2000s",
@@ -451,6 +521,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   },
   {
     slug: "2006-playstation-3",
+    imageUrl: "/images/exhibition/2006-playstation-3.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/2006-playstation-3.jpg",
+    },
     name: "PlayStation 3 (PS3)",
     year: 2006,
     eraLabel: "2000s",
@@ -471,6 +546,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   },
   {
     slug: "2013-playstation-4",
+    imageUrl: "/images/exhibition/2013-playstation-4.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/2013-playstation-4.jpg",
+    },
     name: "PlayStation 4 (PS4)",
     year: 2013,
     eraLabel: "2010s",
@@ -491,6 +571,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   },
   {
     slug: "2020-playstation-5",
+    imageUrl: "/images/exhibition/2020-playstation-5.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/2020-playstation-5.jpg",
+    },
     name: "PlayStation 5 (PS5)",
     year: 2020,
     eraLabel: "2020s",
@@ -511,6 +596,11 @@ export const SEED_ARTIFACTS: Artifact[] = [
   },
   {
     slug: "2024-playstation-5-pro",
+    imageUrl: "/images/exhibition/2024-playstation-5-pro.jpg",
+    imageAttribution: {
+      license: "Original Editorial Render (Unbranded)",
+      sourceUrl: "/images/exhibition/2024-playstation-5-pro.jpg",
+    },
     name: "PlayStation 5 Pro",
     year: 2024,
     eraLabel: "2020s",
