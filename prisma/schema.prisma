@@ -1,0 +1,103 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Category {
+  id            String        @id @default(cuid())
+  slug          String        @unique
+  name          String
+  description   String
+  accentColor   String        @default("#b45309")
+  icon          String        @default("layers")
+  subcategories Subcategory[]
+  lineages      Lineage[]
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+}
+
+model Subcategory {
+  id         String    @id @default(cuid())
+  slug       String    @unique
+  name       String
+  categoryId String
+  category   Category  @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  lineages   Lineage[]
+}
+
+model Lineage {
+  id            String       @id @default(cuid())
+  slug          String       @unique
+  title         String
+  subtitle      String
+  description   String
+  eraSpan       String
+  maker         String
+  categoryId    String
+  category      Category     @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  subcategoryId String?
+  subcategory   Subcategory? @relation(fields: [subcategoryId], references: [id])
+  specTemplate  Json
+  artifacts     Artifact[]
+  createdAt     DateTime     @default(now())
+  updatedAt     DateTime     @updatedAt
+}
+
+model Artifact {
+  id               String     @id @default(cuid())
+  slug             String     @unique
+  name             String
+  year             Int
+  eraLabel         String
+  maker            String
+  designer         String?
+  summary          String
+  significance     String
+  imageUrl         String?
+  imageAttribution Json?
+  specs            Json
+  lineageId        String
+  lineage          Lineage    @relation(fields: [lineageId], references: [id], onDelete: Cascade)
+  orderIndex       Int
+  revisions        Revision[]
+  createdAt        DateTime   @default(now())
+  updatedAt        DateTime   @updatedAt
+
+  @@index([lineageId, orderIndex])
+}
+
+model User {
+  id           String     @id @default(cuid())
+  email        String     @unique
+  name         String
+  role         String     @default("reader")
+  passwordHash String?
+  revisions    Revision[] @relation("SubmittedRevisions")
+  reviewed     Revision[] @relation("ReviewedRevisions")
+  createdAt    DateTime   @default(now())
+}
+
+model Revision {
+  id               String    @id @default(cuid())
+  type             String    // "edit_artifact" | "create_artifact"
+  status           String    @default("pending") // "pending" | "approved" | "rejected"
+  artifactSlug     String?
+  artifact         Artifact? @relation(fields: [artifactSlug], references: [slug], onDelete: SetNull)
+  lineageSlug      String
+  payload          Json
+  rationale        String
+  imageAttribution Json?
+  submittedById    String?
+  submittedBy      User?     @relation("SubmittedRevisions", fields: [submittedById], references: [id])
+  submittedByEmail String
+  reviewedById     String?
+  reviewedBy       User?     @relation("ReviewedRevisions", fields: [reviewedById], references: [id])
+  reviewedByEmail  String?
+  reviewNote       String?
+  createdAt        DateTime  @default(now())
+  reviewedAt       DateTime?
+}
